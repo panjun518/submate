@@ -1,0 +1,12 @@
+services:
+  submate:
+    image: tianjian518/submate:latest
+    container_name: submate
+    restart: unless-stopped
+    ports:
+      - "8765:8765"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - /你的影视库目录:/media
+      - /你的字幕池目录:/subs
